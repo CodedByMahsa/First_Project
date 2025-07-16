@@ -1,0 +1,11 @@
+E:\c#\C# Mohammadi\HomeWorks\Snake\bin\Debug\netcoreapp3.1\Snake.exe
+E:\c#\C# Mohammadi\HomeWorks\Snake\bin\Debug\netcoreapp3.1\Snake.deps.json
+E:\c#\C# Mohammadi\HomeWorks\Snake\bin\Debug\netcoreapp3.1\Snake.runtimeconfig.json
+E:\c#\C# Mohammadi\HomeWorks\Snake\bin\Debug\netcoreapp3.1\Snake.runtimeconfig.dev.json
+E:\c#\C# Mohammadi\HomeWorks\Snake\bin\Debug\netcoreapp3.1\Snake.dll
+E:\c#\C# Mohammadi\HomeWorks\Snake\bin\Debug\netcoreapp3.1\Snake.pdb
+E:\c#\C# Mohammadi\HomeWorks\Snake\obj\Debug\netcoreapp3.1\Snake.csprojAssemblyReference.cache
+E:\c#\C# Mohammadi\HomeWorks\Snake\obj\Debug\netcoreapp3.1\Snake.AssemblyInfoInputs.cache
+E:\c#\C# Mohammadi\HomeWorks\Snake\obj\Debug\netcoreapp3.1\Snake.AssemblyInfo.cs
+E:\c#\C# Mohammadi\HomeWorks\Snake\obj\Debug\netcoreapp3.1\Snake.dll
+E:\c#\C# Mohammadi\HomeWorks\Snake\obj\Debug\netcoreapp3.1\Snake.pdb
